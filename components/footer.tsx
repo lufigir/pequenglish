@@ -11,8 +11,8 @@ export default function Footer () {
         <p className="text-sm text-gray-600 mb-4 md:mb-0">
           Develop by{' '}
           <span className='font-bold text-sm hover:text-teal-600'>
-            <a href="http://felipego.com" target="_blank" rel="noreferrer">
-              felipego.com
+            <a href="https://lufigir.com" target="_blank" rel="noreferrer">
+              lufigir.com
             </a>
           </span>
         </p>
